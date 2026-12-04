@@ -15,8 +15,7 @@ This project analyses two remote-working survey samples (2020: 1,507 respondents
 | `Remote_Work_Intelligence.ipynb` | Main analysis notebook (sections 4 to 12, described below) |
 | `validation_and_insights.py` | Standalone script that independently recalculates the headline figures used in the findings |
 | `Executive_Summary.docx` | Executive summary with 5 findings, 3 recommendations and limitations |
-| `README.md` / this file | Project documentation |
-| `remote_work_dashboard.html` | Interactive dashboard of the cleaned data (supporting file; open in a web browser with internet access) |
+| `README.md` / this file | Project documentation
 
 ## 3. Data
 | Dataset | File | Records | Columns |
